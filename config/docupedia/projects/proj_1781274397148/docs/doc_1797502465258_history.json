@@ -11,6 +11,19 @@
       "details": {
         "title": "10 Reset default layer"
       }
+    },
+    {
+      "id": "hist_1797502556565",
+      "user_id": "user_admin",
+      "username": "admin",
+      "display_name": "Administrator",
+      "action": "update",
+      "timestamp": "2026-12-17T10:15:56.565529Z",
+      "details": {
+        "changes": {
+          "content": "Nội dung tài liệu được cập nhật"
+        }
+      }
     }
   ]
 }
