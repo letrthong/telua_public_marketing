@@ -1,0 +1,16 @@
+{
+  "doc_id": "doc_1797502465258",
+  "history": [
+    {
+      "id": "hist_1797502465263",
+      "user_id": "user_admin",
+      "username": "admin",
+      "display_name": "Administrator",
+      "action": "create",
+      "timestamp": "2026-12-17T10:14:25.263367Z",
+      "details": {
+        "title": "10 Reset default layer"
+      }
+    }
+  ]
+}
