@@ -180,6 +180,26 @@
         "updatedAt": "2026-04-12"
     },
     {
+        "id": "324fd8c6-5fa6-4c95-ac26-d4d612768d26",
+        "filePathId": "qa_probe_missing_dir_xyz/qa.html",
+        "locationName": "QA_PROBE_AREA2_TELUA",
+        "lat": 10,
+        "lng": 106,
+        "radius": 50000,
+        "createdAt": "2026-12-19",
+        "updatedAt": "2026-12-19"
+    },
+    {
+        "id": "8764e698-e5d9-46a5-b4b4-752b7aa54d54",
+        "filePathId": "../../qa_probe_ssti.html",
+        "locationName": "QA_PROBE_AREA_TELUA",
+        "lat": 10,
+        "lng": 106,
+        "radius": 50000,
+        "createdAt": "2026-12-19",
+        "updatedAt": "2026-12-19"
+    },
+    {
         "id": "50f60dc3-5c1e-493d-a63e-988492a3ce7f",
         "filePathId": "hotel_bef410ea-5f62-4b9e-84d0-25c08bd34b2e.json",
         "locationName": "Quảng Ngãi - Châu Ổ",
