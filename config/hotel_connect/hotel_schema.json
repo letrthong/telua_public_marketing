@@ -180,9 +180,9 @@
         "updatedAt": "2026-04-12"
     },
     {
-        "id": "211dc337-fe1d-482c-9c40-22a422bd7c89",
-        "filePathId": "../qa_probe2.json",
-        "locationName": "QA_CLN2_f2",
+        "id": "5e8dd9bf-c082-4903-b8fb-9ede818c756d",
+        "filePathId": "../../qa_probe_ssti.html",
+        "locationName": "QA_C_F4",
         "lat": 10,
         "lng": 106,
         "radius": 50000,
