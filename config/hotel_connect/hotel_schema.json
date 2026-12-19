@@ -180,6 +180,16 @@
         "updatedAt": "2026-04-12"
     },
     {
+        "id": "751bcac2-6983-44bc-a1f2-ad67714cc466",
+        "filePathId": "../../../app/src/data/qa_dir_probe.json",
+        "locationName": "QA_D11",
+        "lat": 10,
+        "lng": 106,
+        "radius": 50000,
+        "createdAt": "2026-12-19",
+        "updatedAt": "2026-12-19"
+    },
+    {
         "id": "85fe7ffc-50a3-4b14-9814-d6fbead1d9e1",
         "filePathId": "../docupedia/qa_docu_probe.html",
         "locationName": "QA_DOCU_HTML",
