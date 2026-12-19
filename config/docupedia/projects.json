@@ -104,6 +104,17 @@
       "allow_public_comments": false,
       "created_at": "2026-10-07T07:58:16.440995Z",
       "updated_at": "2026-10-07T07:58:16.441004Z"
+    },
+    {
+      "id": "proj_1797675918632",
+      "name": "qa_probe",
+      "description": "qa",
+      "owner_id": "user_admin",
+      "is_active": true,
+      "is_public": false,
+      "allow_public_comments": false,
+      "created_at": "2026-12-19T10:25:18.632374Z",
+      "updated_at": "2026-12-19T10:25:18.632382Z"
     }
   ]
 }
