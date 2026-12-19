@@ -180,16 +180,6 @@
         "updatedAt": "2026-04-12"
     },
     {
-        "id": "5e8dd9bf-c082-4903-b8fb-9ede818c756d",
-        "filePathId": "../../qa_probe_ssti.html",
-        "locationName": "QA_C_F4",
-        "lat": 10,
-        "lng": 106,
-        "radius": 50000,
-        "createdAt": "2026-12-19",
-        "updatedAt": "2026-12-19"
-    },
-    {
         "id": "50f60dc3-5c1e-493d-a63e-988492a3ce7f",
         "filePathId": "hotel_bef410ea-5f62-4b9e-84d0-25c08bd34b2e.json",
         "locationName": "Quảng Ngãi - Châu Ổ",
