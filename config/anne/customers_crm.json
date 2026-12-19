@@ -66,5 +66,21 @@
     "isActive": true,
     "createdAt": "2026-12-19T10:26:39Z",
     "updatedAt": "2026-12-19T10:28:35Z"
+  },
+  {
+    "id": "cust_1797679190",
+    "phone": "0926960234",
+    "email": "qa.flower2.1797707988.87917@example.com",
+    "fullName": "QA Probe2",
+    "passwordHash": "pbkdf2:sha256:260000$IwF8yP8Lklheijly$563d621722ca996ce2be80586283547b6d5551ec39a34a46d7e4d0c773974555",
+    "role": "customer",
+    "branchId": null,
+    "tier": "standard",
+    "loyaltyPoints": 50,
+    "totalSpent": 0,
+    "orderCount": 0,
+    "savedAddresses": [],
+    "isActive": true,
+    "createdAt": "2026-12-19T11:19:50Z"
   }
 ]
