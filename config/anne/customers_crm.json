@@ -64,6 +64,7 @@
     "orderCount": 0,
     "savedAddresses": [],
     "isActive": true,
-    "createdAt": "2026-12-19T10:26:39Z"
+    "createdAt": "2026-12-19T10:26:39Z",
+    "updatedAt": "2026-12-19T10:28:35Z"
   }
 ]
