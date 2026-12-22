@@ -1,22 +1,20 @@
 {
   "id": "binh_hoa_04",
-  "name": "Bình Gốm Minh Long",
+  "name": "Kệ hoa chúc mừng khai trương tone hồng sang trọng",
   "nameTextId": null,
-  "category": "binh_hoa",
+  "category": "ke_hoa",
   "productType": "direct",
   "recipe": [],
   "stemCount": 1,
   "unit": null,
   "costPrice": null,
-  "priceLevelId": "price_lvl_02",
-  "priceNumber": 490000,
-  "salePrice": "490,000₫",
-  "originalPrice": "490,000₫",
+  "priceLevelId": "price_lvl_05",
+  "priceNumber": 2500000,
+  "salePrice": "2,500,000₫",
+  "originalPrice": "2,500,000₫",
   "badge": "Bán chạy",
-  "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/binh_gom_su.jpg",
-  "gallery": [
-    "/api/flower/v1/images/binh_hoa_04.webp"
-  ],
+  "image": "/api/flower/v1/images/prod_1797911307_c80dee58.jpg",
+  "gallery": [],
   "description": "",
   "descTextId": null,
   "flowerComposition": "Gốm men mờ cao cấp nung nhiệt độ cao 1200 độ C",
@@ -53,7 +51,7 @@
     "branch_q10": 8
   },
   "dailyQuota": 8,
-  "isActive": false,
-  "updatedAt": "2026-12-22T03:37:23Z",
+  "isActive": true,
+  "updatedAt": "2026-12-22T03:49:01Z",
   "uuid": "f0bbeda2-01e1-55b5-b376-32d67d63c690"
 }

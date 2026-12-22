@@ -1,22 +1,20 @@
 {
   "id": "binh_hoa_1789885874",
-  "name": "Bình hoa gốm men atlantic",
+  "name": "Kệ hoa chúc mừng khai trương tone đỏ giá rẻ",
   "nameTextId": null,
-  "category": "binh_hoa",
+  "category": "ke_hoa",
   "productType": "direct",
   "recipe": [],
   "stemCount": 0,
   "unit": null,
   "costPrice": null,
-  "priceLevelId": "price_lvl_02",
-  "priceNumber": 420000,
-  "salePrice": "420,000₫",
-  "originalPrice": "420,000₫",
+  "priceLevelId": "price_lvl_04",
+  "priceNumber": 1000000,
+  "salePrice": "1,000,000₫",
+  "originalPrice": "1,000,000₫",
   "badge": "",
-  "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/binh_ho_phach.png",
-  "gallery": [
-    "/api/flower/v1/images/prod_1789885814_e4059959.png"
-  ],
+  "image": "/api/flower/v1/images/prod_1797911223_fb1fc0fc.jpg",
+  "gallery": [],
   "description": "",
   "descTextId": null,
   "flowerComposition": "",
@@ -28,7 +26,7 @@
     "branch_q10": 10
   },
   "dailyQuota": 10,
-  "isActive": false,
-  "updatedAt": "2026-12-22T03:37:29Z",
+  "isActive": true,
+  "updatedAt": "2026-12-22T03:47:43Z",
   "uuid": "b0665911-c51b-5a47-9997-d1b65a2d3456"
 }
