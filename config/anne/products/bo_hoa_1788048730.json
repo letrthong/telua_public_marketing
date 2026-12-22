@@ -1,6 +1,6 @@
 {
   "id": "bo_hoa_1788048730",
-  "name": "Bó Hoa Hồng Phấn & Cúc Tana",
+  "name": "Bó Hoa Hồng Sophia size to",
   "nameTextId": null,
   "category": "bo_hoa",
   "productType": "direct",
@@ -8,15 +8,13 @@
   "stemCount": 0,
   "unit": null,
   "costPrice": null,
-  "priceLevelId": "price_lvl_02",
-  "priceNumber": 500000,
-  "salePrice": "500,000₫",
-  "originalPrice": "500,000₫",
+  "priceLevelId": "price_lvl_03",
+  "priceNumber": 850000,
+  "salePrice": "850,000₫",
+  "originalPrice": "850,000₫",
   "badge": "Mới",
-  "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/no_15.jpg",
-  "gallery": [
-    "/api/flower/v1/images/bo_hoa_1788048730.webp"
-  ],
+  "image": "/api/flower/v1/images/prod_1797912306_0395deb2.jpg",
+  "gallery": [],
   "description": "",
   "descTextId": null,
   "flowerComposition": "Xyz",
@@ -53,6 +51,7 @@
     "branch_q10": 10
   },
   "dailyQuota": 10,
-  "isActive": false,
-  "updatedAt": "2026-10-03T08:18:12Z"
+  "isActive": true,
+  "updatedAt": "2026-12-22T04:05:25Z",
+  "uuid": "33e56b83-ee6a-5b23-ba11-d5c9c5e6affc"
 }

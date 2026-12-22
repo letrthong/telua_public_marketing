@@ -1,5 +1,105 @@
 [
   {
+    "id": "bo_hoa_1797912681",
+    "name": "Bó hoa hồng đỏ Ecuador chéo góc",
+    "nameTextId": null,
+    "category": "bo_hoa",
+    "productType": "arranged",
+    "recipe": null,
+    "stemCount": 0,
+    "unit": null,
+    "costPrice": null,
+    "priceLevelId": "price_lvl_02",
+    "priceNumber": 450000,
+    "salePrice": "450,000₫",
+    "originalPrice": "450,000₫",
+    "badge": "",
+    "image": "/api/flower/v1/images/prod_1797912648_fd4dca39.jpg",
+    "i18n": null,
+    "stockByBranch": {
+      "branch_q10": 10
+    },
+    "dailyQuota": 10,
+    "isActive": true,
+    "updatedAt": "2026-12-22T04:11:21Z",
+    "uuid": "11b77274-c0fe-5246-b400-112a16520259"
+  },
+  {
+    "id": "bo_hoa_1797912605",
+    "name": "Bó hoa phăng hồng một mặt size nhỏ",
+    "nameTextId": null,
+    "category": "bo_hoa",
+    "productType": "arranged",
+    "recipe": null,
+    "stemCount": 0,
+    "unit": null,
+    "costPrice": null,
+    "priceLevelId": "price_lvl_02",
+    "priceNumber": 399000,
+    "salePrice": "399,000₫",
+    "originalPrice": "399,000₫",
+    "badge": "",
+    "image": "/api/flower/v1/images/prod_1797912567_4d747553.jpg",
+    "i18n": null,
+    "stockByBranch": {
+      "branch_q10": 10
+    },
+    "dailyQuota": 10,
+    "isActive": true,
+    "updatedAt": "2026-12-22T04:10:05Z",
+    "uuid": "2aeed051-e78d-5251-9e12-bd7a9490e7ab"
+  },
+  {
+    "id": "bo_hoa_1797912510",
+    "name": "Bó hoa hồng phấn Plume, sizee trung",
+    "nameTextId": null,
+    "category": "bo_hoa",
+    "productType": "direct",
+    "recipe": null,
+    "stemCount": 0,
+    "unit": null,
+    "costPrice": null,
+    "priceLevelId": "price_lvl_03",
+    "priceNumber": 850000,
+    "salePrice": "850,000₫",
+    "originalPrice": "850,000₫",
+    "badge": "",
+    "image": "/api/flower/v1/images/prod_1797912482_f5c653c4.jpg",
+    "i18n": null,
+    "stockByBranch": {
+      "branch_q10": 10
+    },
+    "dailyQuota": 10,
+    "isActive": true,
+    "updatedAt": "2026-12-22T04:08:30Z",
+    "uuid": "c56527b1-5043-55f5-88fc-75bee4724b89"
+  },
+  {
+    "id": "bo_hoa_1797912437",
+    "name": "Bó hoa hồng phấn Plume, size to",
+    "nameTextId": null,
+    "category": "bo_hoa",
+    "productType": "direct",
+    "recipe": null,
+    "stemCount": 0,
+    "unit": null,
+    "costPrice": null,
+    "priceLevelId": "price_lvl_04",
+    "priceNumber": 1500000,
+    "salePrice": "1,500,000₫",
+    "originalPrice": "1,500,000₫",
+    "badge": "",
+    "image": "/api/flower/v1/images/prod_1797912386_971b0471.jpg",
+    "i18n": null,
+    "stockByBranch": {
+      "branch_q10": 10
+    },
+    "dailyQuota": 10,
+    "isActive": true,
+    "updatedAt": "2026-12-22T04:07:28Z",
+    "uuid": "cb1e1eb9-26d8-52fa-8ba8-170c123d7234"
+  },
+  {
     "id": "bo_hoa_1793446863",
     "name": "Bó Hoa hồng sophia đường kính 25cm",
     "nameTextId": null,
@@ -333,7 +433,7 @@
   },
   {
     "id": "bo_hoa_1788048671",
-    "name": "Bó Hoa Hồng Song Sắc Hoàng Kim",
+    "name": "Bó Hoa Hồng Ohara siêu to",
     "nameTextId": null,
     "category": "bo_hoa",
     "productType": "direct",
@@ -341,12 +441,12 @@
     "stemCount": 0,
     "unit": null,
     "costPrice": null,
-    "priceLevelId": "price_lvl_02",
-    "priceNumber": 599000,
-    "salePrice": "599,000₫",
-    "originalPrice": "599,000₫",
+    "priceLevelId": "price_lvl_03",
+    "priceNumber": 899000,
+    "salePrice": "899,000₫",
+    "originalPrice": "899,000₫",
     "badge": "Mới",
-    "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/no_11.jpg",
+    "image": "/api/flower/v1/images/prod_1797912179_97c63f94.jpg",
     "i18n": {
       "en": {
         "name": "Dual Tone Red & Gold Rose Bouquet"
@@ -366,12 +466,12 @@
     },
     "dailyQuota": 10,
     "isActive": true,
-    "updatedAt": "2026-10-31T15:52:53Z",
+    "updatedAt": "2026-12-22T04:03:23Z",
     "uuid": "6d2b3592-da01-5155-90b1-9bbf8cbc0137"
   },
   {
     "id": "bo_hoa_1788048730",
-    "name": "Bó Hoa Hồng Phấn & Cúc Tana",
+    "name": "Bó Hoa Hồng Sophia size to",
     "nameTextId": null,
     "category": "bo_hoa",
     "productType": "direct",
@@ -379,12 +479,12 @@
     "stemCount": 0,
     "unit": null,
     "costPrice": null,
-    "priceLevelId": "price_lvl_02",
-    "priceNumber": 500000,
-    "salePrice": "500,000₫",
-    "originalPrice": "500,000₫",
+    "priceLevelId": "price_lvl_03",
+    "priceNumber": 850000,
+    "salePrice": "850,000₫",
+    "originalPrice": "850,000₫",
     "badge": "Mới",
-    "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/no_15.jpg",
+    "image": "/api/flower/v1/images/prod_1797912306_0395deb2.jpg",
     "i18n": {
       "en": {
         "name": "Sweet Pastel Roses & Tana Daisies"
@@ -403,8 +503,8 @@
       "branch_q10": 10
     },
     "dailyQuota": 10,
-    "isActive": false,
-    "updatedAt": "2026-10-03T08:18:12Z",
+    "isActive": true,
+    "updatedAt": "2026-12-22T04:05:25Z",
     "uuid": "33e56b83-ee6a-5b23-ba11-d5c9c5e6affc"
   },
   {

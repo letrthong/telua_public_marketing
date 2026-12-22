@@ -1,6 +1,6 @@
 {
   "id": "bo_hoa_1788048671",
-  "name": "Bó Hoa Hồng Song Sắc Hoàng Kim",
+  "name": "Bó Hoa Hồng Ohara siêu to",
   "nameTextId": null,
   "category": "bo_hoa",
   "productType": "direct",
@@ -8,15 +8,13 @@
   "stemCount": 0,
   "unit": null,
   "costPrice": null,
-  "priceLevelId": "price_lvl_02",
-  "priceNumber": 599000,
-  "salePrice": "599,000₫",
-  "originalPrice": "599,000₫",
+  "priceLevelId": "price_lvl_03",
+  "priceNumber": 899000,
+  "salePrice": "899,000₫",
+  "originalPrice": "899,000₫",
   "badge": "Mới",
-  "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/no_11.jpg",
-  "gallery": [
-    "/api/flower/v1/images/bo_hoa_1788048671.webp"
-  ],
+  "image": "/api/flower/v1/images/prod_1797912179_97c63f94.jpg",
+  "gallery": [],
   "description": "",
   "descTextId": null,
   "flowerComposition": "Yzx",
@@ -54,5 +52,5 @@
   },
   "dailyQuota": 10,
   "isActive": true,
-  "updatedAt": "2026-10-31T15:52:53Z"
+  "updatedAt": "2026-12-22T04:03:23Z"
 }

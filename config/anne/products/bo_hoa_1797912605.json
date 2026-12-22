@@ -1,0 +1,34 @@
+{
+  "id": "bo_hoa_1797912605",
+  "name": "Bó hoa phăng hồng một mặt size nhỏ",
+  "nameTextId": null,
+  "category": "bo_hoa",
+  "productType": "arranged",
+  "recipe": [],
+  "stemCount": 0,
+  "unit": null,
+  "costPrice": null,
+  "priceLevelId": "price_lvl_02",
+  "priceNumber": 399000,
+  "salePrice": "399,000₫",
+  "originalPrice": "399,000₫",
+  "badge": "",
+  "image": "/api/flower/v1/images/prod_1797912567_4d747553.jpg",
+  "gallery": [
+    "/api/flower/v1/images/prod_1797912567_4d747553.jpg"
+  ],
+  "description": "",
+  "descTextId": null,
+  "flowerComposition": "",
+  "compTextId": null,
+  "dimension": "",
+  "careTips": "",
+  "i18n": null,
+  "stockByBranch": {
+    "branch_q10": 10
+  },
+  "dailyQuota": 10,
+  "isActive": true,
+  "createdAt": "2026-12-22T04:10:05Z",
+  "updatedAt": "2026-12-22T04:10:05Z"
+}
