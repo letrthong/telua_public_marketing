@@ -2,21 +2,19 @@
   "id": "ke_hoa_04",
   "name": "Kệ Hoa Phát Tài Phát Đạt",
   "nameTextId": null,
-  "category": "ke_hoa",
+  "category": "gio_hoa",
   "productType": "direct",
   "recipe": [],
   "stemCount": 0,
   "unit": null,
   "costPrice": null,
-  "priceLevelId": "price_lvl_02",
-  "priceNumber": 599000,
-  "salePrice": "599,000₫",
-  "originalPrice": "599,000₫",
+  "priceLevelId": "price_lvl_05",
+  "priceNumber": 4000000,
+  "salePrice": "4,000,000₫",
+  "originalPrice": "4,000,000₫",
   "badge": "",
-  "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/no_06.jpg",
-  "gallery": [
-    "/api/flower/v1/images/ke_hoa_04.webp"
-  ],
+  "image": "/api/flower/v1/images/prod_1797911669_9fe833b4.jpg",
+  "gallery": [],
   "description": "",
   "descTextId": null,
   "flowerComposition": "Hồng Đỏ Sa Mạc (18 cành), Hoa Đồng Tiền đỏ, Hồng Phấn, Lá Bạc Dollar, Kèm Banner chúc mừng cao cấp",
@@ -54,5 +52,5 @@
   },
   "dailyQuota": 4,
   "isActive": true,
-  "updatedAt": "2026-10-31T15:53:06Z"
+  "updatedAt": "2026-12-22T03:54:53Z"
 }

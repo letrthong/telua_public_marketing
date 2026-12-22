@@ -181,20 +181,20 @@
   },
   {
     "id": "bo_hoa_01",
-    "name": "Mây Trắng Bồng Bềnh",
+    "name": "Lẵng hoa khủng lồ 99 bông sang trọng",
     "nameTextId": "prod_name_bo_hoa_01",
-    "category": "bo_hoa",
+    "category": "gio_hoa",
     "productType": "direct",
     "recipe": null,
     "stemCount": 10,
     "unit": null,
     "costPrice": null,
-    "priceLevelId": "price_lvl_02",
-    "priceNumber": 599000,
-    "salePrice": "599,000₫",
-    "originalPrice": "599,000₫",
+    "priceLevelId": "price_lvl_05",
+    "priceNumber": 3650000,
+    "salePrice": "3,650,000₫",
+    "originalPrice": "3,650,000₫",
     "badge": "-7%",
-    "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/no_09.jpg",
+    "image": "/api/flower/v1/images/prod_1797911888_6c51bdd7.jpg",
     "i18n": {
       "en": {
         "name": "Floating White Clouds Bouquet"
@@ -214,7 +214,7 @@
     },
     "dailyQuota": 12,
     "isActive": true,
-    "updatedAt": "2026-10-31T15:53:24Z",
+    "updatedAt": "2026-12-22T03:59:28Z",
     "uuid": "c38c1067-9950-528c-94e1-88a5426ce753"
   },
   {
@@ -295,20 +295,20 @@
   },
   {
     "id": "bo_hoa_1788048626",
-    "name": "Bó Hoa Hồng Vàng Ánh Dương",
+    "name": "Giỏ hoa red lace tone đỏ tặng người yêu, chúc mừng sang trọng",
     "nameTextId": null,
-    "category": "bo_hoa",
+    "category": "gio_hoa",
     "productType": "direct",
     "recipe": null,
     "stemCount": 5,
     "unit": null,
     "costPrice": null,
-    "priceLevelId": "price_lvl_02",
-    "priceNumber": 550000,
-    "salePrice": "550,000₫",
-    "originalPrice": "550,000₫",
+    "priceLevelId": "price_lvl_05",
+    "priceNumber": 2500000,
+    "salePrice": "2,500,000₫",
+    "originalPrice": "2,500,000₫",
     "badge": "Mới",
-    "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/no_12.jpg",
+    "image": "/api/flower/v1/images/prod_1797911784_ba0a2eab.jpg",
     "i18n": {
       "en": {
         "name": "Golden Sunlight Rose Bouquet"
@@ -328,7 +328,7 @@
     },
     "dailyQuota": 10,
     "isActive": true,
-    "updatedAt": "2026-10-31T15:53:49Z",
+    "updatedAt": "2026-12-22T03:57:10Z",
     "uuid": "223da47e-70ea-54f5-bb48-fe8ba31898cd"
   },
   {
@@ -563,18 +563,18 @@
     "id": "ke_hoa_04",
     "name": "Kệ Hoa Phát Tài Phát Đạt",
     "nameTextId": null,
-    "category": "ke_hoa",
+    "category": "gio_hoa",
     "productType": "direct",
     "recipe": null,
     "stemCount": 0,
     "unit": null,
     "costPrice": null,
-    "priceLevelId": "price_lvl_02",
-    "priceNumber": 599000,
-    "salePrice": "599,000₫",
-    "originalPrice": "599,000₫",
+    "priceLevelId": "price_lvl_05",
+    "priceNumber": 4000000,
+    "salePrice": "4,000,000₫",
+    "originalPrice": "4,000,000₫",
     "badge": "",
-    "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/no_06.jpg",
+    "image": "/api/flower/v1/images/prod_1797911669_9fe833b4.jpg",
     "i18n": {
       "en": {
         "name": "Fortune & Flourishing Red Grand Stand"
@@ -594,7 +594,7 @@
     },
     "dailyQuota": 4,
     "isActive": true,
-    "updatedAt": "2026-10-31T15:53:06Z",
+    "updatedAt": "2026-12-22T03:54:53Z",
     "uuid": "fb689cb9-3bdb-5f3c-b8e9-da528a19580b"
   },
   {

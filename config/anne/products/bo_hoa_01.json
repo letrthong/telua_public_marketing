@@ -1,25 +1,23 @@
 {
   "id": "bo_hoa_01",
-  "name": "Mây Trắng Bồng Bềnh",
+  "name": "Lẵng hoa khủng lồ 99 bông sang trọng",
   "nameTextId": "prod_name_bo_hoa_01",
-  "category": "bo_hoa",
+  "category": "gio_hoa",
   "productType": "direct",
   "recipe": [],
   "stemCount": 10,
   "unit": null,
   "costPrice": null,
-  "priceLevelId": "price_lvl_02",
-  "priceNumber": 599000,
-  "salePrice": "599,000₫",
-  "originalPrice": "599,000₫",
+  "priceLevelId": "price_lvl_05",
+  "priceNumber": 3650000,
+  "salePrice": "3,650,000₫",
+  "originalPrice": "3,650,000₫",
   "badge": "-7%",
-  "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/no_09.jpg",
-  "gallery": [
-    "/api/flower/v1/images/bo_hoa_01.webp"
-  ],
+  "image": "/api/flower/v1/images/prod_1797911888_6c51bdd7.jpg",
+  "gallery": [],
   "description": "Bó hoa tone trắng dịu êm kết hợp hoa sao xanh thanh lịch.",
   "descTextId": null,
-  "flowerComposition": "Hồng trắng Ohara (10 cành), Cúc Tana, Hoa Sao Xanh, Lá Bạc Dollar",
+  "flowerComposition": "Hoa hồng đỏ Ecuador",
   "compTextId": null,
   "dimension": "Cao 50cm x Rộng 40cm",
   "careTips": "Cắt gốc 45 độ, phun sương nhẹ cánh hoa mỗi sáng.",
@@ -54,5 +52,5 @@
   },
   "dailyQuota": 12,
   "isActive": true,
-  "updatedAt": "2026-10-31T15:53:24Z"
+  "updatedAt": "2026-12-22T03:59:28Z"
 }

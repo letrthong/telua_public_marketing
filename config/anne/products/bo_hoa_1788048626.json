@@ -1,19 +1,19 @@
 {
   "id": "bo_hoa_1788048626",
-  "name": "Bó Hoa Hồng Vàng Ánh Dương",
+  "name": "Giỏ hoa red lace tone đỏ tặng người yêu, chúc mừng sang trọng",
   "nameTextId": null,
-  "category": "bo_hoa",
+  "category": "gio_hoa",
   "productType": "direct",
   "recipe": [],
   "stemCount": 5,
   "unit": null,
   "costPrice": null,
-  "priceLevelId": "price_lvl_02",
-  "priceNumber": 550000,
-  "salePrice": "550,000₫",
-  "originalPrice": "550,000₫",
+  "priceLevelId": "price_lvl_05",
+  "priceNumber": 2500000,
+  "salePrice": "2,500,000₫",
+  "originalPrice": "2,500,000₫",
   "badge": "Mới",
-  "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/no_12.jpg",
+  "image": "/api/flower/v1/images/prod_1797911784_ba0a2eab.jpg",
   "gallery": [],
   "description": "",
   "descTextId": null,
@@ -40,5 +40,5 @@
   },
   "dailyQuota": 10,
   "isActive": true,
-  "updatedAt": "2026-10-31T15:53:49Z"
+  "updatedAt": "2026-12-22T03:57:10Z"
 }
