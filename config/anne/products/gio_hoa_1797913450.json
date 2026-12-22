@@ -1,0 +1,34 @@
+{
+  "id": "gio_hoa_1797913450",
+  "name": "Giỏ hoa chúc mừng sinh nhật, khai trương, sang trọng 2",
+  "nameTextId": null,
+  "category": "gio_hoa",
+  "productType": "arranged",
+  "recipe": [],
+  "stemCount": 0,
+  "unit": null,
+  "costPrice": null,
+  "priceLevelId": "price_lvl_04",
+  "priceNumber": 900000,
+  "salePrice": "900,000₫",
+  "originalPrice": "900,000₫",
+  "badge": "",
+  "image": "/api/flower/v1/images/prod_1797913411_2d1f7e0f.jpg",
+  "gallery": [
+    "/api/flower/v1/images/prod_1797913411_2d1f7e0f.jpg"
+  ],
+  "description": "",
+  "descTextId": null,
+  "flowerComposition": "",
+  "compTextId": null,
+  "dimension": "",
+  "careTips": "",
+  "i18n": null,
+  "stockByBranch": {
+    "branch_q10": 10
+  },
+  "dailyQuota": 10,
+  "isActive": true,
+  "createdAt": "2026-12-22T04:24:10Z",
+  "updatedAt": "2026-12-22T04:24:10Z"
+}

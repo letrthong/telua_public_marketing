@@ -1,0 +1,34 @@
+{
+  "id": "gio_hoa_1797913614",
+  "name": "Giỏ hoa sophia mix",
+  "nameTextId": null,
+  "category": "gio_hoa",
+  "productType": "arranged",
+  "recipe": [],
+  "stemCount": 0,
+  "unit": null,
+  "costPrice": null,
+  "priceLevelId": "price_lvl_02",
+  "priceNumber": 450000,
+  "salePrice": "450,000₫",
+  "originalPrice": "450,000₫",
+  "badge": "",
+  "image": "/api/flower/v1/images/prod_1797913592_e94529a9.jpg",
+  "gallery": [
+    "/api/flower/v1/images/prod_1797913592_e94529a9.jpg"
+  ],
+  "description": "",
+  "descTextId": null,
+  "flowerComposition": "",
+  "compTextId": null,
+  "dimension": "",
+  "careTips": "",
+  "i18n": null,
+  "stockByBranch": {
+    "branch_q10": 10
+  },
+  "dailyQuota": 10,
+  "isActive": true,
+  "createdAt": "2026-12-22T04:26:54Z",
+  "updatedAt": "2026-12-22T04:26:54Z"
+}

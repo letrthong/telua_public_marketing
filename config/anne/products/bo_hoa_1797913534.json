@@ -1,0 +1,33 @@
+{
+  "id": "bo_hoa_1797913534",
+  "name": "Bó hoa Peony sang trọng 9 bông",
+  "nameTextId": null,
+  "category": "bo_hoa",
+  "productType": "arranged",
+  "recipe": [],
+  "stemCount": 0,
+  "unit": null,
+  "costPrice": null,
+  "priceLevelId": "price_lvl_05",
+  "priceNumber": 4500000,
+  "salePrice": "4,500,000₫",
+  "originalPrice": "4,500,000₫",
+  "badge": "",
+  "image": "/api/flower/v1/images/prod_1797913487_2ef1cf67.jpg",
+  "gallery": [
+    "/api/flower/v1/images/prod_1797913487_2ef1cf67.jpg"
+  ],
+  "description": "",
+  "descTextId": null,
+  "flowerComposition": "",
+  "compTextId": null,
+  "dimension": "",
+  "careTips": "",
+  "i18n": null,
+  "stockByBranch": {
+    "branch_q10": 10
+  },
+  "dailyQuota": 10,
+  "isActive": true,
+  "updatedAt": "2026-12-22T04:27:49Z"
+}

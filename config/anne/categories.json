@@ -74,8 +74,8 @@
     "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/no_04.jpg",
     "icon": "fa-solid fa-wine-glass",
     "order": 3,
-    "status": "active",
-    "isActive": true,
+    "status": "inactive",
+    "isActive": false,
     "isDeleted": false,
     "description": "Mẫu bình cắm hoa nghệ thuật phong cách 'Thả Bình' tinh tế cho không gian sống",
     "i18n": {
@@ -97,7 +97,7 @@
       }
     },
     "createdAt": "2026-08-21T00:00:00Z",
-    "updatedAt": "2026-10-04T01:35:08Z",
+    "updatedAt": "2026-12-22T04:29:47Z",
     "textId": "cat_vase",
     "deletedAt": null
   },
@@ -142,8 +142,8 @@
     "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/moth_orchid.jpg",
     "icon": "fa-solid fa-seedling",
     "order": 5,
-    "status": "active",
-    "isActive": true,
+    "status": "inactive",
+    "isActive": false,
     "isDeleted": false,
     "description": "Chậu hoa lan hồ điệp thuần khiết, quà tặng cao cấp",
     "i18n": {
@@ -165,7 +165,7 @@
       }
     },
     "createdAt": "2026-08-21T00:00:00Z",
-    "updatedAt": "2026-10-04T01:35:16Z",
+    "updatedAt": "2026-12-22T04:29:52Z",
     "textId": "cat_orchid",
     "deletedAt": null
   },
@@ -176,8 +176,8 @@
     "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/no_09.jpg",
     "icon": "fa-solid fa-heart",
     "order": 6,
-    "status": "active",
-    "isActive": true,
+    "status": "inactive",
+    "isActive": false,
     "isDeleted": false,
     "description": "Hoa cưới cầm tay cô dâu, hoa cài áo và trang trí lễ cưới",
     "i18n": {
@@ -199,7 +199,7 @@
       }
     },
     "createdAt": "2026-08-21T00:00:00Z",
-    "updatedAt": "2026-10-04T01:35:35Z",
+    "updatedAt": "2026-12-22T04:29:55Z",
     "textId": "cat_wedding",
     "deletedAt": null
   }
