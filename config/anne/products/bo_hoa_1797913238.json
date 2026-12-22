@@ -1,0 +1,34 @@
+{
+  "id": "bo_hoa_1797913238",
+  "name": "Bó hoa sophia chéo góc trắng",
+  "nameTextId": null,
+  "category": "bo_hoa",
+  "productType": "arranged",
+  "recipe": [],
+  "stemCount": 0,
+  "unit": null,
+  "costPrice": null,
+  "priceLevelId": "price_lvl_03",
+  "priceNumber": 850000,
+  "salePrice": "850,000₫",
+  "originalPrice": "850,000₫",
+  "badge": "",
+  "image": "/api/flower/v1/images/prod_1797913217_0c850715.jpg",
+  "gallery": [
+    "/api/flower/v1/images/prod_1797913217_0c850715.jpg"
+  ],
+  "description": "",
+  "descTextId": null,
+  "flowerComposition": "",
+  "compTextId": null,
+  "dimension": "",
+  "careTips": "",
+  "i18n": null,
+  "stockByBranch": {
+    "branch_q10": 10
+  },
+  "dailyQuota": 10,
+  "isActive": true,
+  "createdAt": "2026-12-22T04:20:38Z",
+  "updatedAt": "2026-12-22T04:20:38Z"
+}

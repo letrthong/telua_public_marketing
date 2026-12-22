@@ -1,0 +1,34 @@
+{
+  "id": "bo_hoa_1797913159",
+  "name": "Bó hoa Ecuador mix",
+  "nameTextId": null,
+  "category": "bo_hoa",
+  "productType": "arranged",
+  "recipe": [],
+  "stemCount": 0,
+  "unit": null,
+  "costPrice": null,
+  "priceLevelId": "price_lvl_03",
+  "priceNumber": 650000,
+  "salePrice": "650,000₫",
+  "originalPrice": "650,000₫",
+  "badge": "",
+  "image": "/api/flower/v1/images/prod_1797913136_6d01c7be.jpg",
+  "gallery": [
+    "/api/flower/v1/images/prod_1797913136_6d01c7be.jpg"
+  ],
+  "description": "",
+  "descTextId": null,
+  "flowerComposition": "",
+  "compTextId": null,
+  "dimension": "",
+  "careTips": "",
+  "i18n": null,
+  "stockByBranch": {
+    "branch_q10": 10
+  },
+  "dailyQuota": 10,
+  "isActive": true,
+  "createdAt": "2026-12-22T04:19:19Z",
+  "updatedAt": "2026-12-22T04:19:19Z"
+}

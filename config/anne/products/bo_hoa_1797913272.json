@@ -1,0 +1,34 @@
+{
+  "id": "bo_hoa_1797913272",
+  "name": "Bó hoa to ecuador",
+  "nameTextId": null,
+  "category": "bo_hoa",
+  "productType": "arranged",
+  "recipe": [],
+  "stemCount": 0,
+  "unit": null,
+  "costPrice": null,
+  "priceLevelId": "price_lvl_04",
+  "priceNumber": 1200000,
+  "salePrice": "1,200,000₫",
+  "originalPrice": "1,200,000₫",
+  "badge": "",
+  "image": "/api/flower/v1/images/prod_1797913254_fd35cb62.jpg",
+  "gallery": [
+    "/api/flower/v1/images/prod_1797913254_fd35cb62.jpg"
+  ],
+  "description": "",
+  "descTextId": null,
+  "flowerComposition": "",
+  "compTextId": null,
+  "dimension": "",
+  "careTips": "",
+  "i18n": null,
+  "stockByBranch": {
+    "branch_q10": 10
+  },
+  "dailyQuota": 10,
+  "isActive": true,
+  "createdAt": "2026-12-22T04:21:12Z",
+  "updatedAt": "2026-12-22T04:21:12Z"
+}
