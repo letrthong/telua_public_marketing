@@ -53,6 +53,7 @@
     "branch_q10": 10
   },
   "dailyQuota": 10,
-  "isActive": true,
-  "updatedAt": "2026-10-04T01:34:54Z"
+  "isActive": false,
+  "updatedAt": "2026-12-22T03:37:34Z",
+  "uuid": "a8d8e28e-08e0-50ff-abb5-7e706a6601fd"
 }

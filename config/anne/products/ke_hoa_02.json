@@ -1,6 +1,6 @@
 {
   "id": "ke_hoa_02",
-  "name": "Kệ Hoa Chúc Mừng Ember Corgart",
+  "name": "Kệ Hoa Chúc Mừng Tone Đỏ luxury",
   "nameTextId": null,
   "category": "ke_hoa",
   "productType": "direct",
@@ -8,18 +8,16 @@
   "stemCount": 0,
   "unit": null,
   "costPrice": null,
-  "priceLevelId": "price_lvl_02",
-  "priceNumber": 599000,
-  "salePrice": "599,000₫",
-  "originalPrice": "599,000₫",
+  "priceLevelId": "price_lvl_05",
+  "priceNumber": 6000000,
+  "salePrice": "6,000,000₫",
+  "originalPrice": "6,000,000₫",
   "badge": "Hot",
-  "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/no_08.jpg",
-  "gallery": [
-    "/api/flower/v1/images/ke_hoa_02.webp"
-  ],
+  "image": "/api/flower/v1/images/prod_1797910763_0902bc71.jpg",
+  "gallery": [],
   "description": "",
   "descTextId": null,
-  "flowerComposition": "Hoa Hồng Cam Spirit (20 cành), Cúc Mẫu Đơn cam, Hoa Đồng Tiền nhí, Lá Bạch Đàn, Kèm Banner chúc mừng cao cấp",
+  "flowerComposition": "Thảo đường hoàng đế, lan hồ điệp, hoa hồng, đồng tiền, lan moka",
   "compTextId": null,
   "dimension": "Cao 160cm x Rộng 70cm (Kệ chân gỗ)",
   "careTips": "Đặt nơi thoáng mát tránh ánh nắng gắt trực tiếp, châm nước vào mút xốp mỗi ngày.",
@@ -54,5 +52,6 @@
   },
   "dailyQuota": 5,
   "isActive": true,
-  "updatedAt": "2026-10-31T15:52:37Z"
+  "updatedAt": "2026-12-22T03:40:38Z",
+  "uuid": "90f9b1d1-1d17-5f0d-8589-0d0ac207622f"
 }

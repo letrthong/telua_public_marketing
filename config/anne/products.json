@@ -70,8 +70,8 @@
       "branch_q10": 10
     },
     "dailyQuota": 10,
-    "isActive": true,
-    "updatedAt": "2026-09-26T16:58:07Z",
+    "isActive": false,
+    "updatedAt": "2026-12-22T03:37:29Z",
     "uuid": "b0665911-c51b-5a47-9997-d1b65a2d3456"
   },
   {
@@ -137,8 +137,8 @@
       "branch_q10": 5
     },
     "dailyQuota": 5,
-    "isActive": true,
-    "updatedAt": "2026-09-28T16:23:43Z",
+    "isActive": false,
+    "updatedAt": "2026-12-22T03:36:43Z",
     "uuid": "e5b7c3bd-df0c-5a1d-9fc3-dfa08b60220c"
   },
   {
@@ -175,8 +175,8 @@
       "branch_q10": 8
     },
     "dailyQuota": 8,
-    "isActive": true,
-    "updatedAt": "2026-09-28T16:29:35Z",
+    "isActive": false,
+    "updatedAt": "2026-12-22T03:37:23Z",
     "uuid": "f0bbeda2-01e1-55b5-b376-32d67d63c690"
   },
   {
@@ -251,8 +251,8 @@
       "branch_q10": 8
     },
     "dailyQuota": 8,
-    "isActive": true,
-    "updatedAt": "2026-10-31T15:51:45Z",
+    "isActive": false,
+    "updatedAt": "2026-12-22T03:37:38Z",
     "uuid": "9178febc-811b-5b89-835c-0601d680c63e"
   },
   {
@@ -441,8 +441,8 @@
       "branch_q10": 10
     },
     "dailyQuota": 10,
-    "isActive": true,
-    "updatedAt": "2026-10-04T01:34:54Z",
+    "isActive": false,
+    "updatedAt": "2026-12-22T03:37:34Z",
     "uuid": "a8d8e28e-08e0-50ff-abb5-7e706a6601fd"
   },
   {
@@ -479,8 +479,8 @@
       "branch_q10": 6
     },
     "dailyQuota": 6,
-    "isActive": true,
-    "updatedAt": "2026-10-31T15:52:24Z",
+    "isActive": false,
+    "updatedAt": "2026-12-22T03:37:43Z",
     "uuid": "27674a3f-f676-5e88-a257-0b2572ddbd85"
   },
   {
@@ -523,7 +523,7 @@
   },
   {
     "id": "ke_hoa_02",
-    "name": "Kệ Hoa Chúc Mừng Ember Corgart",
+    "name": "Kệ Hoa Chúc Mừng Tone Đỏ luxury",
     "nameTextId": null,
     "category": "ke_hoa",
     "productType": "direct",
@@ -531,12 +531,12 @@
     "stemCount": 0,
     "unit": null,
     "costPrice": null,
-    "priceLevelId": "price_lvl_02",
-    "priceNumber": 599000,
-    "salePrice": "599,000₫",
-    "originalPrice": "599,000₫",
+    "priceLevelId": "price_lvl_05",
+    "priceNumber": 6000000,
+    "salePrice": "6,000,000₫",
+    "originalPrice": "6,000,000₫",
     "badge": "Hot",
-    "image": "https://raw.githubusercontent.com/letrthong/telua_public_image/main/anne/images/no_08.jpg",
+    "image": "/api/flower/v1/images/prod_1797910763_0902bc71.jpg",
     "i18n": {
       "en": {
         "name": "Ember Modern Congratulatory Flower Stand"
@@ -556,7 +556,7 @@
     },
     "dailyQuota": 5,
     "isActive": true,
-    "updatedAt": "2026-10-31T15:52:37Z",
+    "updatedAt": "2026-12-22T03:40:38Z",
     "uuid": "90f9b1d1-1d17-5f0d-8589-0d0ac207622f"
   },
   {
