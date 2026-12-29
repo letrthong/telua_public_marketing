@@ -164,5 +164,21 @@
     "isActive": true,
     "createdAt": "2026-12-29T18:23:41Z",
     "updatedAt": "2026-12-29T18:32:35Z"
+  },
+  {
+    "id": "cust_1798569518",
+    "phone": "0911223399",
+    "email": "probe.telua.92@mailinator.com",
+    "fullName": "Role Probe",
+    "passwordHash": "pbkdf2:sha256:260000$mY9JCYDP8UpYyX4c$c88913b492f5594543f6cd482ff1581bb5496829981004bcf7a5ecd852ea2872",
+    "role": "customer",
+    "branchId": null,
+    "tier": "standard",
+    "loyaltyPoints": 50,
+    "totalSpent": 0,
+    "orderCount": 0,
+    "savedAddresses": [],
+    "isActive": true,
+    "createdAt": "2026-12-29T18:38:38Z"
   }
 ]
