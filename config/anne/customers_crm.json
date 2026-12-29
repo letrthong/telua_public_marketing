@@ -180,5 +180,21 @@
     "savedAddresses": [],
     "isActive": true,
     "createdAt": "2026-12-29T18:38:38Z"
+  },
+  {
+    "id": "cust_1798571419",
+    "phone": "0938776611",
+    "email": "qa.tester.7788@example.com",
+    "fullName": "QA Tester",
+    "passwordHash": "pbkdf2:sha256:260000$I89YOKKnZOvBfD2t$4c16fd8158d6d12e9382b391f38b98e15d463379f4a112fabb3ae6599839ecf7",
+    "role": "customer",
+    "branchId": null,
+    "tier": "standard",
+    "loyaltyPoints": 50,
+    "totalSpent": 0,
+    "orderCount": 0,
+    "savedAddresses": [],
+    "isActive": true,
+    "createdAt": "2026-12-29T19:10:19Z"
   }
 ]
