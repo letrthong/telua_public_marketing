@@ -147,5 +147,21 @@
     "savedAddresses": [],
     "isActive": true,
     "createdAt": "2026-12-29T17:52:31Z"
+  },
+  {
+    "id": "cust_1798568621",
+    "phone": "0911223344",
+    "email": "probe.telua.91@mailinator.com",
+    "fullName": "Tran Probe",
+    "passwordHash": "pbkdf2:sha256:260000$gLbWnGUEIS0tJc72$de307d55b072f3e826fd588d8c774c886f31f972b82146011ab78e8d54ec7ac5",
+    "role": "customer",
+    "branchId": null,
+    "tier": "standard",
+    "loyaltyPoints": 50,
+    "totalSpent": 0,
+    "orderCount": 0,
+    "savedAddresses": [],
+    "isActive": true,
+    "createdAt": "2026-12-29T18:23:41Z"
   }
 ]
